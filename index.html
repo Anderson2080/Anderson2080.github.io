@@ -340,29 +340,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-11-30 03:53</span>
+                <span class="text-slate-500">2026-12-01 11:25</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            每Token 47焦耳的死亡螺旋：当KV Cache撕裂HBM4良率、硅光互联撞上1.6Tbps的物理墙
+            8TB/s带宽撞上1.2kW热墙：Test-Time Compute的算力账本、KV Cache碎片化与硅光互联的物理清算
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            华尔街正在为“推理即印钞”的叙事支付溢价，但物理定律不接受市梦率。当前市场对Test-Time Compute的定价建立在两个谎言之上：其一，认为算力扩张可线性摊薄单位Token成本；其二，假设HBM带宽增速能匹配模型上下文膨胀。硬核数据给出相反结论：在FP8精度下，100K上下文并发请求将瞬间榨干单颗80GB HBM3e的物理容量，KV Cache碎片化使有效带宽利用率跌破62%，NVLink Switch成为最大拥塞节点。硅光互联的1.6Tbps模块功耗仍卡在8.5pJ/bit，距离铜缆能效交叉点仅剩一代工艺。本文用微秒级延迟账本、TSV热密度极限和SRAM面积公式，拆解这场算力军备竞赛中谁在裸泳。
+            市场对"推理时代"的定价建立在两个谎言上：其一，Test-Time Compute是免费的能力放大器；其二，HBM容量与带宽可线性堆叠。物理定律不参与叙事。本文用硬参数清算：FP8精度下，100K上下文单请求的KV Cache占用约1.6GB，并发128路即触发204.8GB驻留需求，直接击穿单颗80GB HBM3e封装上限，迫使系统进入跨节点重载，NVLink与InfiniBand成为最大拥塞节点。HBM3e的TSV热密度在1.2kW封装功耗下逼近散热极限，堆叠层数提升的边际带宽收益被pJ/bit能耗吞噬。硅光互联在<2m机架内延迟优势不足5微秒，却在>10m跨机柜场景将SerDes能耗从5pJ/bit压至1.5pJ/bit，这是唯一可验证的经济性拐点。KV Cache碎片化导致有效显存利用率跌破60%，PagedAttention的块管理开销在长上下文下产生不可忽略的元数据放大。本文给出可复算的带宽、功耗与成本账本，拒绝形容词。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261130_035332.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261201_112538.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261129_032627.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度下的KV Cache撕裂80GB HBM3e，硅光互联与Test-Time Compute的万亿级物理清算</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-29 03:26</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261128_042814.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当100K上下文撕裂HBM3e物理极限，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-28 04:28</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261127_044315.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-27 04:43</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261126_043855.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">从HBM3e的1.2pJ/bit能耗墙到硅光互联的0.1pJ/bit救赎：拆解Test-Time Compute如何在微秒级延迟下绞杀80GB显存与NVLink拓扑</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-26 04:38</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261130_035332.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">每Token 47焦耳的死亡螺旋：当KV Cache撕裂HBM4良率、硅光互联撞上1.6Tbps的物理墙</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-30 03:53</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261129_032627.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度下的KV Cache撕裂80GB HBM3e，硅光互联与Test-Time Compute的万亿级物理清算</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-29 03:26</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261128_042814.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当100K上下文撕裂HBM3e物理极限，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-28 04:28</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261127_044315.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-11-27 04:43</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -644,22 +646,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://www.servethehome.com/nextsilicon-arbel-risc-v-cpu-shown-at-sc26/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
-    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">NextSilicon Arbel RISC-V CPU Shown at SC26</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">NextSilicon从数据流加速器"顺手"流片RISC-V CPU，本质是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">用加速器IP反哺通用核，赌的是RISC-V数据中心生态窗口期</span>。但Arbel仅是测试芯片，离量产与软件栈成熟还差十万八千里，别被SC26的展台灯光晃了眼——没有编译器生态的RISC-V CPU，只是硅片上的行为艺术。</p>
-</a>
-
-<a href="https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Chip Industry Technical Paper Roundup: Nov. 25</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">本周论文清单暴露了AI Infra的真战场：<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">HBF降GPU延迟、混合键合3D NAND模拟IMC、BSPDN背面时钟网格</span>——全是围绕"内存墙"和"供电墙"的硬骨头。chiplet良率匹配与LLM-agent验证后量子硬件则是工程化补课。别只盯算力数字，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">谁先啃下HBM替代方案与背面供电，谁就握住下一代GPU的命门</span>。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">HBM-on-GPU的细间距TSV不是堆叠炫技，而是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">用粗粒度访问换取带宽-功耗-良率的三角平衡</span>。imec与SK hynix的DTCO路径直指AI算力墙：内存墙未破，堆叠再高也是给漏电和散热打工。别吹3D，先看TSV良率能不能撑过量产。</p>
 </a>
 
-<a href="https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-for-ai-training-data-grows" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://arxiv.org/abs/2611.38092" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Mercor Plans Asia Expansion as Demand for AI Training Data Grows</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">Mercor赴亚洲设点、瞄准中国模型厂商，说明<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">Agent训练数据的"人力外包"模式正被地缘政治逼成区域化供应链</span>。所谓"AI训练数据"本质是专家标注与RLHF燃料，亚洲廉价专家池是成本洼地。但<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">数据合规与跨境流动是悬顶之剑</span>，Mercor若只做人力套利而无数据治理护城河，扩张越快，监管反噬越狠。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">CoT监控在代码破坏场景的结论被搬到真实漏洞复现，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">攻防Agent的"可信监控"本质是猫鼠同笼的伪命题</span>。攻击型Agent一旦具备真实漏洞利用能力，监控信号与攻击行为同源，控制评估沦为自证清白。安全圈别再拿benchmark当护城河。</p>
+</a>
+
+<a href="https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Chip Industry Technical Paper Roundup: Dec. 1</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">本期论文清单暴露产业焦虑：<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">Beyond-EUV掩模、多Agent RTL生成、DDR5 Rowhammer、Mott神经元</span>四线并进，说明摩尔定律靠单点突破已死。多Agent做RTL优化是EDA的救命稻草还是学术自嗨？看谁能先过PPA签核这一关，否则全是PPT。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
