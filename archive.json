@@ -1,5 +1,12 @@
 [
   {
+    "id": "20261207_035731",
+    "date": "2026-12-07 03:57",
+    "title": "硅基算力的三体死局：当FP8 KV Cache以3.2TB/s撕裂HBM3e，硅光互联的1.5pJ/bit账本能否在微秒级拥塞中拯救Transformer？",
+    "excerpt": "华尔街对“推理成本线性下降”的定价模型建立在三个被物理定律否决的假设上。第一，Test-Time Compute的Scaling Law被误读为算力堆叠问题，实际是内存带宽的指数级绞杀：在FP8精度下，单条100K上下文请求的KV Cache占用为100K×2×d_model×layers×1Byte，以Llama-3-70B（d_model=8192，layers=80）计，单请求即达131GB，直接击穿单颗HBM3e 24GB×8堆栈的192GB物理上限，并发数>1即触发OOM。第二，HBM3e的8Gbps/pin速率已将TSV热密度推至0.8W/mm²，堆叠良率与散热预算同步触顶，2025年HBM供给增速（约1.6×）远低于KV Cache需求增速（约4.2×）。第三，硅光互联的1.5pJ/bit能耗账本在NVLink铜缆的0.5pJ/bit面前并无优势，真正的瓶颈是光电转换的2μs级延迟，在All-Reduce同步中放大为毫秒级尾延迟。本报告用参数推演证明：当前架构下，Test-Time Compute的边际收益在并发>8时归零，市场对“无限推理扩展”的估值溢价存在系统性高估。",
+    "url": "articles/20261207_035731.html"
+  },
+  {
     "id": "20261206_033947",
     "date": "2026-12-06 03:39",
     "title": "算力绞肉机：当KV Cache撕裂HBM3e，硅光互联与Test-Time Compute的万亿晶体管死亡账本",
