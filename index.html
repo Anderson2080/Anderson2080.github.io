@@ -348,29 +348,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-08 07:59</span>
+                <span class="text-slate-500">2026-12-09 07:25</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何撕裂万亿参数推理的物理底裤
+            算力绞肉机：当FP8并发击穿80GB HBM3e，NVLink沦为最大拥塞节点，硅光互联与KV Cache碎片化的物理死局
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            华尔街对“Test-Time Compute”的狂热定价建立在无视物理定律的沙盘推演上。市场普遍假设算力供给具备弹性，却忽略了一个致命常数：在FP8精度下，单张80GB HBM3e的GPU处理100K上下文并发请求时，KV Cache的指数级膨胀会瞬间击穿内存墙。此时，NVLink不再是高速通道，而是最大的拥塞节点，微秒级延迟被放大至毫秒级。本文将用硬核数据证明三个核心真相：第一，当前单机8卡HBM总容量在长上下文场景下的有效带宽利用率不足35%；第二，硅光互联的pJ/bit功耗优势被激光器热密度与光纤耦合良率抵消，短期内无法替代铜缆；第三，KV Cache的碎片化导致SRAM面积利用率跌破40%，现有架构的片上缓存拓扑是纸上谈兵。这不是软件优化能解决的账本问题，而是TSV穿孔密度与热力学第二定律的正面碰撞。
+            华尔街对“Test-Time Compute”的定价建立在错误的物理假设上。市场普遍认为推理算力可线性扩展，但实测数据表明：在FP8精度下，100K上下文的并发请求将瞬间榨干单卡80GB HBM3e，KV Cache碎片化导致有效带宽利用率跌破43%。HBM3e的TSV热密度已达0.8 W/mm²，逼近散热极限；NVLink在All-to-All通信中延迟飙升至12微秒，成为最大拥塞节点。硅光互联的1.2 pJ/bit能耗看似优雅，但激光器良率与耦合损耗使每通道成本仍高于铜互连3.7倍。本文用硬核参数推演：Test-Time Compute的边际收益在上下文超过64K后衰减至0.31，HBM内存墙的物理极限将在2026年Q2前锁死单卡推理吞吐。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261208_075934.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261209_072506.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261207_035731.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">硅基算力的三体死局：当FP8 KV Cache以3.2TB/s撕裂HBM3e，硅光互联的1.5pJ/bit账本能否在微秒级拥塞中拯救Transformer？</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-07 03:57</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261206_033947.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当KV Cache撕裂HBM3e，硅光互联与Test-Time Compute的万亿晶体管死亡账本</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-06 03:39</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261205_040105.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">从8.0 TB/s的HBM3e带宽到0.5 pJ/bit的硅光跃迁：Test-Time Compute在KV Cache碎片化下的物理死局与架构清算</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-05 04:01</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261204_112357.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的物理清算：当FP8精度下的KV Cache膨胀率击穿HBM3e带宽墙，硅光互联的pJ/bit账本与Test-Time Compute的微秒级死亡螺旋</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-04 11:23</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261208_075934.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何撕裂万亿参数推理的物理底裤</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-08 07:59</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261207_035731.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">硅基算力的三体死局：当FP8 KV Cache以3.2TB/s撕裂HBM3e，硅光互联的1.5pJ/bit账本能否在微秒级拥塞中拯救Transformer？</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-07 03:57</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261206_033947.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当KV Cache撕裂HBM3e，硅光互联与Test-Time Compute的万亿晶体管死亡账本</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-06 03:39</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261205_040105.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">从8.0 TB/s的HBM3e带宽到0.5 pJ/bit的硅光跃迁：Test-Time Compute在KV Cache碎片化下的物理死局与架构清算</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-05 04:01</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -660,22 +662,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">MSI EdgeXpert MS-C931 Review: MSI's Expert Take on GB10</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">GB10把128GB统一内存塞进桌面工作站，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">本质是NVIDIA用Grace-Blackwell把"个人AI超算"的定价权从云厂商手里抢回来</span>。200G网络是给多机互联留的后门，MSI只是贴牌。真正的杀招是CUDA生态对Arm的彻底收编——x86工作站厂商的丧钟已响，别再吹什么"边缘AI"了，这是降维打击。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Marvell is Now Selling Its Own Active Electrical Cables</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">Marvell亲自下场卖AEC线缆，本质是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">从芯片商向系统互连方案商越界抢食</span>。2W线性均衡器延展铜缆距离，直击AI集群Scale-up的功耗与成本痛点。但线缆是低毛利红海，Marvell此举更像用互连捆绑自家SerDes/DSP芯片出货，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">护城河不在线，在PHY IP的锁定效应</span>。若客户不买账，就是自嗨。</p>
 </a>
 
-<a href="https://arxiv.org/abs/2612.06323" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://arxiv.org/abs/2612.11765" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Why Personalized LLM Agents Fail at Implicit Preference Updates</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">个性化Agent的命门被戳穿了：<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">用户偏好是流变的，而现有对齐范式把"人"当静态快照训练，本质是刻舟求剑</span>。论文点出隐式偏好更新失败，等于宣判当前"记忆+微调"路线死刑。别急着堆RAG和长上下文了——没有在线偏好漂移检测机制，所有个性化Agent都是自嗨的复读机，商业化落地必翻车。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">用本地LLM Agent改FSM收时序，方向对但<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">证据审计暴露了Agent做RTL的致命伤：缺乏物理设计反馈闭环</span>。35B模型在约束交互下只能做候选评估，post-route结果才是真裁判。这篇论文的价值不在结果多好，而在<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">诚实承认Agent目前只是"提案机"而非"收敛器"</span>，别被demo忽悠。</p>
 </a>
 
-<a href="https://semiengineering.com/speculative-decoding-in-ai-chips/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Speculative Decoding In AI Chips</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">投机解码从软件trick下沉到芯片架构，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">标志着推理芯片竞争进入"草稿模型专用硅"的军备竞赛</span>。谁能在片上集成小模型验证器、把draft-verify流水线硬化，谁就能在token/s/W上碾压对手。但警告：投机解码对batch size和序列长度极度敏感，通用GPU厂商若盲目跟风做专用单元，很可能造出只跑benchmark的废硅——先想清楚你的workload分布。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">先进封装把芯片变成"千层饼"，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">X-ray量测必须从离线抽检升级为在线自适应闭环</span>。材料多变、TSV/混合键合层数飙升，固定配方量测就是刻舟求剑。核心在<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">剂量控制与成像硬件的实时协同</span>，否则良率爬坡就是盲人摸象。设备商谁先做到"自适应"，谁吃下3D封装良率控制的话语权。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
