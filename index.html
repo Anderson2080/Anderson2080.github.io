@@ -351,29 +351,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-11 11:53</span>
+                <span class="text-slate-500">2026-12-12 12:04</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的虚假繁荣
+            算力绞肉机：当Test-Time Compute撞上HBM物理墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的经济学账本
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            华尔街对AI推理算力的线性外推存在致命误判。市场普遍假设算力增长等同于营收增长，却无视了冯·诺依曼架构在物理层面的绝对死锁。当前大模型推理的真实瓶颈并非TFLOPS不足，而是内存带宽（GB/s）与互联功耗（pJ/bit）的极度失衡。本文以硬核物理参数为手术刀，解剖三大谎言：第一，Test-Time Compute（测试时计算）的Scaling Law在并发场景下，将因KV Cache的指数级膨胀而瞬间击穿单节点HBM3e的80GB容量上限；第二，硅光互联的商用化受限于激光器功耗与光电转换的量子效率，短期内无法解决NVLink在微秒级延迟下的拥塞崩溃；第三，KV Cache的碎片化导致显存利用率跌破60%，内存墙的物理极限正在吞噬AI基础设施的资本回报率（ROIC）。
+            市场对AI推理成本的定价建立在两个谎言之上：其一是“算法效率提升将抵消硬件瓶颈”，其二是“硅光互联是即插即用的带宽解药”。本文以物理定律与商业账本为手术刀，解剖Test-Time Compute的真实算力消耗、HBM3e的TSV热密度死结、硅光互联的pJ/bit能耗账，以及KV Cache在并发场景下的内存碎片化灾难。核心结论：在FP8精度下，100K上下文的并发请求将瞬间榨干单颗80GB HBM3e的容量预算，NVLink与HBM之间的带宽剪刀差使互联拓扑成为最大拥塞节点；硅光互联在<10 pJ/bit的能耗目标下仍受制于激光器良率与封装热预算；KV Cache的碎片化使有效内存利用率跌破60%，直接推高每token推理成本。任何忽视这些物理常数的估值模型，都是在为幻觉定价。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261211_115313.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261212_120409.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261210_105941.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-10 10:59</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261209_072506.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8并发击穿80GB HBM3e，NVLink沦为最大拥塞节点，硅光互联与KV Cache碎片化的物理死局</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-09 07:25</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261208_075934.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何撕裂万亿参数推理的物理底裤</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-08 07:59</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261207_035731.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">硅基算力的三体死局：当FP8 KV Cache以3.2TB/s撕裂HBM3e，硅光互联的1.5pJ/bit账本能否在微秒级拥塞中拯救Transformer？</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-07 03:57</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261211_115313.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的虚假繁荣</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-11 11:53</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261210_105941.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-10 10:59</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261209_072506.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8并发击穿80GB HBM3e，NVLink沦为最大拥塞节点，硅光互联与KV Cache碎片化的物理死局</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-09 07:25</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261208_075934.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何撕裂万亿参数推理的物理底裤</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-08 07:59</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -666,22 +668,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Intel Arc Pro B70 Review: Fighting For Workstation Inference</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">Intel用32GB VRAM的Battlemage硬刚工作站推理，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">本质是拿显存容量换生态缺口</span>。但软件栈成熟度与CUDA护城河差距仍是致命伤，专业用户不会为省几张卡钱赌上迁移成本。这是防守性产品，不是颠覆性武器。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">双卡64GB显存看似香，但<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">Intel的软件栈才是真正的成本黑洞</span>。SYCL生态成熟度远逊CUDA，本地部署省下的硬件钱，全得用工程师的头发来还。预算党别被显存数字忽悠，先问问自己能不能啃动oneAPI的坑。</p>
 </a>
 
-<a href="https://www.theinformation.com/articles/nvidias-big-shift-means" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
-    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">What Nvidia’s Big Shift Means</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">Nvidia停售区域云芯片转做"AI工厂"整包输出，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这是从卖铲子升级为卖矿场运营权的降维打击</span>。表面收缩渠道，实则用Agent化交付锁定算力主权。中小云厂商将被抽走议价筹码，沦为Nvidia生态的佃农。</p>
+<a href="https://www.servethehome.com/intel-arc-pro-b70-review-fighting-for-workstation-inference/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Intel Arc Pro B70 Review: Fighting For Workstation Inference</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">32GB显存打推理，纸面参数能碰瓷A6000，实际是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">用价格换生态妥协的防守型产品</span>。Battlemage架构能效有进步，但驱动稳定性和框架适配仍是硬伤。Intel在专业卡市场抢的是"能用就行"的客户，不是追求极致吞吐的玩家。</p>
 </a>
 
 <a href="https://semiengineering.com/chip-industry-week-in-review-167/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
     <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Chip Industry Week In Review</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">Intel 14A进展、埃米级量测、低温混合键合、SiC扩产、光子集成——<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">全行业在3nm以下用先进封装和材料工程硬续摩尔定律</span>。但Nvidia遭监管围剿与衬底产能扩张并存，说明地缘政治正把供应链撕成平行体系，效率让位于安全。</p>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">Intel 14A进展与Nvidia监管压力同框，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">先进制程的地缘博弈已从产能转向合规成本</span>。SiC扩张和低温混合键合是封装侧的暗线，光子学验证流程补全意味着CPO离量产更近一步。别只盯算力，供应链的每一环都在重新定价。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
