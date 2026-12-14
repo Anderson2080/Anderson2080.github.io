@@ -353,29 +353,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-13 09:52</span>
+                <span class="text-slate-500">2026-12-14 10:23</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话
+            算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何将NVLink变成最大拥塞节点
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            市场对AI推理成本的定价模型建立在“算力线性扩张”的谎言之上。华尔街当前押注的Test-Time Compute（测试时计算）缩放定律，在物理定律面前是一张无法兑现的支票。本文用硬核数据证明三个核心真相：第一，在FP8精度下，100K上下文的并发请求将瞬间榨干80GB HBM3e，KV Cache碎片化导致的有效带宽利用率跌破40%，NVLink沦为最大拥塞节点；第二，硅光互联的pJ/bit功耗优势在1.6Tbps以上速率被激光器电光转换效率（<15%）和光纤耦合损耗（>3dB）吞噬，2027年前无法替代铜缆成为scale-up域主力；第三，HBM4的TSV热密度突破150W/cm²，堆叠良率与散热预算构成硬性天花板，单封装容量在2028年前锁死在288GB。任何忽略内存墙物理约束的推理算力扩张模型，都是对资本的结构性欺诈。
+            市场对Test-Time Compute的狂热建立在“算力无限供给”的谎言之上。华尔街当前定价的推理扩容逻辑，忽略了三个物理硬约束：第一，在FP8精度下，单次100K上下文请求的KV Cache占用约1.6GB，80GB HBM3e在并发50路时即告枯竭，此时NVLink的900GB/s双向带宽成为最大拥塞节点，而非算力单元；第二，HBM3e的TSV热密度已逼近1.2 W/mm²，堆叠良率在12-Hi以上呈指数衰减，2025年有效供给缺口约18%；第三，硅光互联的激光器功耗与耦合损耗在pJ/bit量级上尚未击穿铜缆的能效墙，1.6Tb/s光模块的每比特成本仍是400G铜缆的2.3倍。本文用参数推演证明：Test-Time Compute的边际收益在并发超过32路时被内存墙吞噬，KV Cache碎片化导致的有效带宽利用率仅61%，硅光互联的商用拐点在2027年而非2025年。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261213_095235.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261214_102341.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261212_120409.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM物理墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的经济学账本</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-12 12:04</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261211_115313.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的虚假繁荣</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-11 11:53</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261210_105941.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-10 10:59</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261209_072506.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8并发击穿80GB HBM3e，NVLink沦为最大拥塞节点，硅光互联与KV Cache碎片化的物理死局</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-09 07:25</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261213_095235.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-13 09:52</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261212_120409.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM物理墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的经济学账本</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-12 12:04</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261211_115313.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的虚假繁荣</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-11 11:53</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261210_105941.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-10 10:59</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -670,22 +672,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
-    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">双卡Arc Pro B70凑128GB显存跑本地大模型，看似性价比炸裂，实则是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">Intel软件栈的“信仰税”</span>。SYCL生态成熟度远逊CUDA，驱动踩坑成本足以吞噬硬件差价。预算敏感型玩家可玩，生产环境慎入——省下的钱终将以工程师工时偿还。</p>
-</a>
-
-<a href="https://www.theinformation.com/articles/guns-cash-air-filters-ai-doom-prep-widens-beyond-tech-super-rich" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
-    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Guns, Cash and Air Filters: AI Doom Prep Widens Beyond Tech Super Rich</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">AI末日论从极客圈下沉到中产，本质是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">Agent自主性失控焦虑的具象化投射</span>。当模型开始自主调用工具、执行长链任务，人类对“拔电源”的掌控感正在瓦解。这不是科幻，是产品设计必须直面的信任赤字——可解释性与硬中断机制，比囤罐头更紧迫。</p>
-</a>
-
-<a href="https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">硅光验证从多边形回归真实几何，直击<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">光子器件曲线结构被版图离散化扭曲的行业顽疾</span>。传统EDA的曼哈顿化假设在波导拐弯处失效，中心线与宽度剖面的真值提取是良率命门。谁先打通曲线感知的全流程验证，谁就握住硅光量产的最后一把钥匙。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">New Approaches Open The Door To Mass-Market Chiplets</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">Chiplet喊了五年"量产"，终于有人把标准化接口和封装良率visibility摆上台面。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">没有UCIe级别的互操作共识，所谓mass-market只是大厂自嗨的定制硅</span>。中小Fabless想复用IP？先交生态税。这波"开门"开的是后门——谁掌握封装标准，谁就掐住下一轮算力定价权。</p>
+</a>
+
+<a href="https://arxiv.org/abs/2612.17398" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">Agent自动形式化数学证明，最致命的不是证错，是"证对了但意思变了"。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这篇论文戳破皇帝新衣：LLM在Lean里跑通FLT，中间对象语义保真度无人审计</span>。形式化验证的信任链一旦断裂，Agent产出的"定理"就是高级幻觉。做AI4Math的，先补语义审计这一课，别急着发通稿。</p>
+</a>
+
+<a href="https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">OpenAI周末甩12篇数学transcript，还蹭黎曼猜想——<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这是算力叙事换皮：推理集群烧出来的"数学突破"，本质是给Infra估值找新故事</span>。没同行评审、没Lean验证、没可复现pipeline，先发博客后补证据。数学界要的是证明，不是PR稿。真正该问的是：这些token烧在训练还是推理？账单谁付？</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
