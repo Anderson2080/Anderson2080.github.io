@@ -355,29 +355,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-15 16:21</span>
+                <span class="text-slate-500">2026-12-16 10:02</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            算力账本已死：当KV Cache碎片化撞上HBM3e的1.2pJ/bit物理墙，硅光互联只是华尔街的止痛剂而非解药
+            算力账本的血腥真相：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解AI推理经济学
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            市场正在为"Test-Time Compute"和"百万token上下文"支付荒谬的溢价。卖方报告用"推理需求爆发"掩盖了一个物理事实：在FP8精度下，100K上下文的并发请求将瞬间榨干80GB HBM3e，KV Cache的碎片化分配使有效带宽利用率跌破43%，NVLink在8卡拓扑下成为最大拥塞节点，单token延迟从理论值12ms劣化至47ms。硅光互联被包装成救世主，但1.2pJ/bit的能效账本在2027年前无法覆盖CoWoS封装面积与激光器良率的双重约束。本文用三组硬核推演证明：当前架构的瓶颈不在算力峰值，而在内存墙的物理常数——HBM3e的TSV热密度上限为0.8W/mm²，KV Cache的页表碎片化使有效容量缩水至标称值的61%，而多智能体并发的互联拓扑在64节点以上呈现O(n²)的拥塞劣化。任何声称"软件优化可绕过物理极限"的叙事，都是在用会计手段掩盖热力学第二定律。
+            市场正在为"推理时计算"（Test-Time Compute）的叙事支付荒谬的溢价，却集体无视一个物理事实：当前HBM3e的带宽增长斜率（约1.6×/代）远低于模型参数与上下文长度的膨胀斜率（约4×/代）。本报告用硬核账本证明三个核心真相：第一，在FP8精度下，100K上下文的并发请求将瞬间榨干80GB HBM3e，导致NVLink变成最大的拥塞节点，单token边际成本不降反升；第二，KV Cache碎片化使有效显存利用率跌破62%，PagedAttention只是把碎片从OS层转移到TLB层，并未消除物理浪费；第三，硅光互联的pJ/bit优势在<2m的机柜内被激光器热漂移与耦合损耗抵消，真正的瓶颈是SerDes的能效墙而非光本身。全文以TFLOPS、GB/s、pJ/bit、mm²、微秒延迟为唯一语言，拒绝任何形容词。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261215_162112.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261216_100247.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261214_102341.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何将NVLink变成最大拥塞节点</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-14 10:23</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261213_095235.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-13 09:52</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261212_120409.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM物理墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的经济学账本</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-12 12:04</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261211_115313.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的虚假繁荣</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-11 11:53</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261215_162112.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：当KV Cache碎片化撞上HBM3e的1.2pJ/bit物理墙，硅光互联只是华尔街的止痛剂而非解药</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-15 16:21</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261214_102341.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何将NVLink变成最大拥塞节点</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-14 10:23</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261213_095235.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何埋葬万亿参数推理神话</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-13 09:52</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261212_120409.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当Test-Time Compute撞上HBM物理墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的经济学账本</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-12 12:04</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -674,22 +676,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://www.servethehome.com/msi-pro-max-edge-ai-review-ryzen-ai-to-the-max/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">MSI PRO MAX EDGE AI+ Review: Ryzen AI to the Max</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">AMD Ryzen AI MAX+ 395的功耗表现才是这场评测的真正主角。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">边缘AI推理的能效比正在成为比峰值算力更致命的竞争维度</span>，MSI这台机器暴露了x86阵营在AI PC功耗墙上的真实底牌——不是跑分，是瓦特。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Phison Pascari X201P 15.36TB U.2 NVMe SSD Review</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">Phison X2主控+SK海力士V9 NAND的组合，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">本质是AI推理场景下"容量密度优先于极限IOPS"的务实转向</span>。15.36TB单盘意味着KV Cache与向量库可本地化部署，但真正看点是混合负载稳定性——若QLC级耐久度撑不住Agent高频读写，这盘就是数据中心里的定时炸弹。</p>
 </a>
 
-<a href="https://www.theinformation.com/articles/exa-search-engine-agents-doubles-monthly-revenue" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://arxiv.org/abs/2612.22969" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Exa, a Search Engine for Agents, Doubles Monthly Revenue</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">Agent专用搜索引擎月收入翻倍，说明<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">Agent经济的基础设施层正在脱离人类搜索范式独立变现</span>。Exa卖的不是检索，是Agent的"感官外包"——谁掌握Agent的输入管道，谁就掐住了下一代流量入口的咽喉。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">SkillRefiner: Offline Skill Refinement from Historical Agent Traces</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">从历史轨迹离线提炼技能，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这是把Agent从"每次重跑烧token"推向"技能资产化复用"的关键一步</span>。但离线精炼的致命伤在于分布漂移——历史轨迹里的成功模式，在环境变化后可能变成过拟合的教条。真正该问的是：技能版本如何与在线反馈闭环，否则就是精致的考古学。</p>
 </a>
 
-<a href="https://semiengineering.com/what-comes-after-axi-bridges/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">What Comes After AXI Bridges</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">AXI桥接已到物理极限，多die封装的数据搬运正在逼出下一代互连协议。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">Chiplet的瓶颈从来不在计算die，而在die与die之间那条"高速公路"的收费站设计</span>——谁定义后AXI时代的互连标准，谁就掌握多die组装的定价权。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">Z-Pitch微缩是3D NAND堆叠层数竞赛的物理天花板，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">氧化物/字线层减薄直接决定单晶圆比特成本能否继续下探</span>。但减薄到极限后，隧穿漏电与编程干扰会反噬可靠性——这不是工艺问题，是器件物理的硬墙。谁先突破Z-Pitch，谁就握住AI时代存储定价权。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
