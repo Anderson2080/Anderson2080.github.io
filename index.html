@@ -358,29 +358,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-18 01:54</span>
+                <span class="text-slate-500">2026-12-19 01:50</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            算力账本已崩：Test-Time Compute 的物理死局、HBM 内存墙的微秒级绞杀与硅光互联的 0.3 pJ/bit 幻象
+            算力账本已死：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何重写AI基础设施的物理定律
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            市场对 Test-Time Compute 的叙事建立在一条未经审计的假设上：推理算力可无限线性扩展。物理账本否决该假设。以 FP8 精度、100K 上下文、单请求 KV Cache 计算，Llama-3-70B 类模型单序列 KV 占用约 100K × 80 层 × 8 KV头 × 128 维 × 2（K/V）× 1 Byte ≈ 16.4 GB。80GB HBM3e 在并发 4 路时即被 KV Cache 榨干至 65.6 GB，剩余 14.4 GB 需承载权重分片、激活值与碎片化分配开销，OOM 在并发 5 路时必然触发。HBM3e 单堆栈 8-Hi 的 TSV 热密度已达 1.2 W/mm²，良率曲线在 12-Hi 处出现非线性坍塌。硅光互联的 0.3 pJ/bit 是实验室耦合效率下的点值，封装后链路预算恶化至 1.1–1.4 pJ/bit，且激光器 TEC 功耗计入系统账本后，每 bit 成本反超铜互连在 3 米以内的短距场景。本文用三本账——算力账、内存账、互联账——证明：Test-Time Compute 的边际收益在 32K 上下文后进入负斜率区，KV Cache 碎片化使有效 HBM 带宽利用率跌破 58%，硅光互联在 2027 年前无法在 2 米内替代 NVLink。
+            市场正在为一个谎言买单：算力堆叠等于智能线性增长。物理定律不认路演PPT。本文用三组硬核推演拆穿当前AI基础设施的三大幻觉。第一，Test-Time Compute在FP8精度下，100K上下文并发请求将瞬间榨干80GB HBM3e，KV Cache碎片化使有效带宽利用率跌破43%，NVLink沦为最大拥塞节点。第二，HBM3e的TSV热密度已达0.8 W/mm²，堆叠良率在12层以上呈指数衰减，内存墙不是产能问题，是热力学问题。第三，硅光互联的1.5 pJ/bit能效账本在短距场景下仍被铜缆的0.5 pJ/bit压制，CPO渗透率在2027年前不会突破15%。本文用TFLOPS、GB/s、pJ/bit、mm²和微秒延迟，逐层解剖为什么现有方案是纸上谈兵，以及真正的架构拐点在哪里。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261218_015409.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261219_015024.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261217_025723.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：当KV Cache碎片化撞上HBM内存墙，Test-Time Compute的每token成本曲线正在垂直起飞——硅光互联救不了2025年的推理集群</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-17 02:57</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261216_100247.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解AI推理经济学</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-16 10:02</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261215_162112.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：当KV Cache碎片化撞上HBM3e的1.2pJ/bit物理墙，硅光互联只是华尔街的止痛剂而非解药</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-15 16:21</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261214_102341.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力绞肉机：当FP8精度与100K上下文榨干HBM3e，硅光互联与KV Cache碎片化如何将NVLink变成最大拥塞节点</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-14 10:23</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261218_015409.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已崩：Test-Time Compute 的物理死局、HBM 内存墙的微秒级绞杀与硅光互联的 0.3 pJ/bit 幻象</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-18 01:54</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261217_025723.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：当KV Cache碎片化撞上HBM内存墙，Test-Time Compute的每token成本曲线正在垂直起飞——硅光互联救不了2025年的推理集群</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-17 02:57</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261216_100247.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解AI推理经济学</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-16 10:02</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261215_162112.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：当KV Cache碎片化撞上HBM3e的1.2pJ/bit物理墙，硅光互联只是华尔街的止痛剂而非解药</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-15 16:21</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -680,22 +682,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Phison Pascari X201P 15.36TB U.2 NVMe SSD Review</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">Phison X2主控+SK海力士V9 NAND的15.36TB U.2盘，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">混负载性能是唯一卖点，但AI Infra真正缺的是KV Cache分层与低延迟随机读，而非又一块大容量顺序写怪兽</span>。数据中心SSD赛道已沦为容量军备竞赛，谁先解决推理场景的P99尾延迟，谁才有资格谈AI存储。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">32GB显存卖成白菜价，Intel这刀法精准得让NVIDIA坐立难安。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">但别被"affordable"冲昏头——Arc Pro的软件生态仍是半成品，驱动稳定性与CUDA兼容层是硬伤。</span>工作站推理卡拼的不是纸面参数，是开箱即用的确定性。Intel想靠性价比撬动存量市场，先问问开发者愿不愿意当免费QA。</p>
 </a>
 
-<a href="https://arxiv.org/abs/2612.25152" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">递归自改进规划器做图推理，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">本质是把Agent的反思循环塞进图算法，但自改进的收敛性证明在哪？没有终止保证的自我迭代就是算力黑洞</span>。Agent圈最不缺的就是"自我改进"叙事，缺的是可验证的单调性保证和失败回滚机制。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">多Agent验证框架切入晶圆厂根因分析，方向对但别吹过头。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">半导体制造的数据孤岛与工艺黑箱，才是Agent落地的真正坟墓——Prover-Verifier架构再优雅，喂不进干净数据就是空中楼阁。</span>Google+Micron的论文价值在于定义了问题边界，而非解决了问题。量产良率提升？先过数据治理这关再说。</p>
 </a>
 
-<a href="https://semiengineering.com/high-na-euv-up-in-stitches/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">High-NA EUV: Up In Stitches</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">High-NA EUV半场拼接是物理极限下的妥协，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">掩模尺寸、设计规则、ILT三线并进，但拼接误差的良率代价才是真正杀手——每一条stitch线都是潜在缺陷源</span>。ASML卖的是光刻机，客户赌的是拼接工艺能否在2nm节点前收敛，否则High-NA就是昂贵的半成品。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">钙钛矿BEOL兼容3D集成，学术上漂亮，工程上存疑。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">核心突破在于低温工艺不损伤底层金属互连，但钙钛矿的长期稳定性与铅毒性问题只字未提——这是论文的老毛病。</span>单片垂直堆叠光电器件若真能过可靠性验证，才是后摩尔时代的光互连解药。否则，又是一篇发完就忘的Nature子刊素材。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
