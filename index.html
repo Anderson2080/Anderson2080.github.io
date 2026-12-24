@@ -363,29 +363,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-23 03:01</span>
+                <span class="text-slate-500">2026-12-24 02:59</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            算力账本已死：Test-Time Compute 的 3.2 pJ/bit 物理墙、HBM3e 的 8-Hi 良率悬崖，以及 KV Cache 碎片化如何把 NVLink 变成 1.8 TB/s 的拥塞地狱
+            算力账本的死刑判决：当FP8 KV Cache在80GB HBM3e里引爆1.2TB/s的NVLink血栓，硅光互联与Test-Time Compute的物理账本根本对不上
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            市场在兜售一个谎言：Test-Time Compute 是“免费”的推理扩展，只要堆 GPU 就能线性换智能。物理账本不认这个。本文用三组硬参数拆穿它：其一，FP8 精度下 100K 上下文的并发请求，单请求 KV Cache 占用 12.8 GB，8 并发即榨干 80GB HBM3e 的 102.4 GB 可用带宽池，NVLink 从互联退化为 1.8 TB/s 的拥塞节点；其二，HBM3e 8-Hi 堆叠的 TSV 热密度已达 0.42 W/mm²，良率在 12 层节点跌破 55%，每 GB 成本曲线在 2026 年反转向上；其三，硅光互联的 3.2 pJ/bit 能效墙与 0.5 dB/cm 波导损耗，决定了 1.6T 光模块在 2 米内无法替代铜缆的 0.8 pJ/bit。KV Cache 碎片化不是软件 bug，是 128B 对齐粒度与 2 MB 页表项在 80GB 地址空间上的必然熵增。结论：推理成本曲线在 2026 H2 出现拐点，单位 token 成本不降反升 18-24%。
+            市场正在兜售一个危险的谎言：Test-Time Compute（测试时计算）可以无限堆叠推理算力，硅光互联将无缝解决内存墙，KV Cache碎片化只是软件调度问题。本文用硬核物理参数证伪这三条叙事。第一，FP8精度下，100K上下文、batch=32的并发请求，KV Cache占用达1.6TB，是单颗H100 80GB HBM3e容量的20倍，强制触发跨节点NVLink传输，单次decode step的KV读取延迟从微秒级劣化至毫秒级，吞吐崩塌87%。第二，HBM3e的TSV热密度已逼近0.8 W/mm²的散热红线，12层堆叠良率跌破65%，每GB成本曲线在2026年Q2后陡峭上扬。第三，硅光互联的pJ/bit优势在<10m距离内被激光器TDP和耦合损耗抵消，CPO方案的系统级能效仅比可插拔光模块优18%，远非市场预期的3倍。本文用三张账本——算力账、热账、互联账——证明：当前架构下，长上下文推理的经济性在物理层面不成立。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261223_030132.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261224_025922.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261222_033913.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当KV Cache撕裂HBM3e，硅光互联与Test-Time Compute的万亿参数幻觉</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-22 03:39</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261221_014642.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当FP8把80GB HBM3e撕成碎片，硅光互联还救不了你的KV Cache碎片化</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-21 01:46</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261220_013805.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力炼狱：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的经济学</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-20 01:38</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261219_015024.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何重写AI基础设施的物理定律</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-19 01:50</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261223_030132.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：Test-Time Compute 的 3.2 pJ/bit 物理墙、HBM3e 的 8-Hi 良率悬崖，以及 KV Cache 碎片化如何把 NVLink 变成 1.8 TB/s 的拥塞地狱</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-23 03:01</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261222_033913.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当KV Cache撕裂HBM3e，硅光互联与Test-Time Compute的万亿参数幻觉</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-22 03:39</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261221_014642.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当FP8把80GB HBM3e撕成碎片，硅光互联还救不了你的KV Cache碎片化</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-21 01:46</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261220_013805.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力炼狱：当Test-Time Compute撞上HBM内存墙，硅光互联与KV Cache碎片化如何肢解万亿参数推理的经济学</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-20 01:38</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -690,22 +692,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
-    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Monotonic Machine Learning Improves Full-Chip Inverse Lithography</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">用ML替换规则表做全芯片ILT，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">本质是EDA在2nm以下节点被物理极限逼到墙角后的必然转向</span>。单调性约束是工程妥协，不是理论突破——晶圆均匀性提升的背后，是计算光刻从"查表"到"求解"的范式迁移，但代价是验证闭环更长、签核更重。谁先把ML-ILT塞进量产flow，谁就握住先进制程的良率命门。</p>
-</a>
-
-<a href="https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://arxiv.org/abs/2612.35695" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">2026 In Review: Faster Design, Harder To Trust</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">AI把芯片设计速度拉满，却把信任成本推到历史高位。<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">多物理场+AI工具链的"快"是用形式验证和安全审计的"重"换来的</span>。这不是进步，是债务转移：设计周期压缩30%，验证工作量翻倍。2026年的真相是——AI让造芯片更容易，让证明芯片可信更难，而后者才是量产的门票。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed"><span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">单机百Agent共驻本地LLM，KV缓存与内存换页是死穴</span>。该文直击"零Swap回收+相位感知调度"，本质是把Agent生命周期当作内存管理问题而非推理优化问题——这才是边缘Agent Infra的正确抽象层。但论文回避了多租户隔离与OOM尾延迟，工程落地仍存疑。</p>
 </a>
 
-<a href="https://www.theinformation.com/articles/jensen-huang-sticks-unconventional-idea-of-succession-planning" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://www.theinformation.com/briefings/palo-alto-networks-to-buy-cybersecurity-startup-terra-security" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Jensen Huang Sticks to Unconventional Idea of Succession Planning</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">黄仁勋的接班计划"非传统"，翻译过来就是：<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">没有计划，或者计划就是他自己永不退场</span>。Nvidia的Agent叙事越宏大，组织对单一大脑的依赖越致命。当AI Infra的护城河建立在创始人直觉上，这不是治理问题，是系统性单点故障——资本市场迟早会给这个"非传统"重新定价。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Palo Alto Networks to Buy Cybersecurity Startup Terra Security</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed"><span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">安全巨头收购"AI Agent攻防"初创，等于承认人工渗透测试已死</span>。Terra用Agent自动测试企业防御，Palo Alto买的是"用Agent打Agent"的军备竞赛入场券。犀利点：Agent安全从"防护对象"变成"攻击武器"，买方市场已从工具采购转向能力并购，独立Agent安全创业窗口正在关闭。</p>
+</a>
+
+<a href="https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Monotonic Machine Learning For Semiconductor Mask Synthesis</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed"><span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">用单调性约束ML做逆光刻与曲线掩模，是EUV时代计算光刻的刚需</span>。传统ILT算力爆炸，ML加速不稀奇，但"单调"保证物理可解性才是真突破——否则生成的是漂亮但不可制造的掩模。犀利点：这本质是给黑盒AI套物理缰绳，先进节点掩模合成正从"仿真驱动"转向"可证明ML驱动"。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
