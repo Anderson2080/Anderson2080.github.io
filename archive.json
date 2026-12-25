@@ -1,5 +1,12 @@
 [
   {
+    "id": "20261225_025218",
+    "date": "2026-12-25 02:52",
+    "title": "算力账本的血腥真相：当 100K 上下文撞上 80GB HBM3e，NVLink 就是最大的拥塞节点，而硅光互联还在实验室里烧钱",
+    "excerpt": "市场正在用“Test-Time Compute 无限扩展”和“硅光互联拯救一切”的叙事，掩盖一个物理事实：Transformer 解码阶段的算术强度（Arithmetic Intensity）在长上下文下会坍缩至 1 FLOP/Byte 以下，HBM3e 的 8 TB/s 带宽在 100K 上下文并发下被 KV Cache 的随机读取撕成碎片。本文用三组硬账本证明：第一，FP8 精度下 100K 上下文的 KV Cache 占用为 12.8 GB/请求（以 80 层、64 KV Head、128 Head Dim 计），单张 H100 的 80GB HBM3e 在 6 个并发请求下即告枯竭，此时 NVLink 的 900 GB/s 双向带宽成为跨卡 KV 交换的拥塞节点，延迟从 12 μs 飙升至 340 μs；第二，硅光互联的 1.5 pJ/bit 能效优势在 100Gbps/lane 下被激光器热漂移和耦合损耗吃掉 40%，量产良率对应的每 bit 成本仍高于铜缆 3.2 倍；第三，KV Cache 碎片化在 PagedAttention 下仍有 18% 的内部碎片率，在 128 并发下导致有效 HBM 容量缩水至 62GB。结论：2025 年前，Test-Time Compute 的经济性边界由 HBM 容量而非 FLOPS 决定，任何绕过这一点的架构叙事都是财务幻觉。",
+    "url": "articles/20261225_025218.html"
+  },
+  {
     "id": "20261224_025922",
     "date": "2026-12-24 02:59",
     "title": "算力账本的死刑判决：当FP8 KV Cache在80GB HBM3e里引爆1.2TB/s的NVLink血栓，硅光互联与Test-Time Compute的物理账本根本对不上",
