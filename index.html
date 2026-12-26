@@ -365,29 +365,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-25 02:52</span>
+                <span class="text-slate-500">2026-12-26 02:43</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            算力账本的血腥真相：当 100K 上下文撞上 80GB HBM3e，NVLink 就是最大的拥塞节点，而硅光互联还在实验室里烧钱
+            系统升级中
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            市场正在用“Test-Time Compute 无限扩展”和“硅光互联拯救一切”的叙事，掩盖一个物理事实：Transformer 解码阶段的算术强度（Arithmetic Intensity）在长上下文下会坍缩至 1 FLOP/Byte 以下，HBM3e 的 8 TB/s 带宽在 100K 上下文并发下被 KV Cache 的随机读取撕成碎片。本文用三组硬账本证明：第一，FP8 精度下 100K 上下文的 KV Cache 占用为 12.8 GB/请求（以 80 层、64 KV Head、128 Head Dim 计），单张 H100 的 80GB HBM3e 在 6 个并发请求下即告枯竭，此时 NVLink 的 900 GB/s 双向带宽成为跨卡 KV 交换的拥塞节点，延迟从 12 μs 飙升至 340 μs；第二，硅光互联的 1.5 pJ/bit 能效优势在 100Gbps/lane 下被激光器热漂移和耦合损耗吃掉 40%，量产良率对应的每 bit 成本仍高于铜缆 3.2 倍；第三，KV Cache 碎片化在 PagedAttention 下仍有 18% 的内部碎片率，在 128 并发下导致有效 HBM 容量缩水至 62GB。结论：2025 年前，Test-Time Compute 的经济性边界由 HBM 容量而非 FLOPS 决定，任何绕过这一点的架构叙事都是财务幻觉。
+            <p>算力重组中...</p>
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261225_025218.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261226_024304.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261224_025922.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的死刑判决：当FP8 KV Cache在80GB HBM3e里引爆1.2TB/s的NVLink血栓，硅光互联与Test-Time Compute的物理账本根本对不上</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-24 02:59</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261223_030132.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：Test-Time Compute 的 3.2 pJ/bit 物理墙、HBM3e 的 8-Hi 良率悬崖，以及 KV Cache 碎片化如何把 NVLink 变成 1.8 TB/s 的拥塞地狱</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-23 03:01</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261222_033913.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当KV Cache撕裂HBM3e，硅光互联与Test-Time Compute的万亿参数幻觉</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-22 03:39</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261221_014642.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当FP8把80GB HBM3e撕成碎片，硅光互联还救不了你的KV Cache碎片化</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-21 01:46</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261225_025218.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当 100K 上下文撞上 80GB HBM3e，NVLink 就是最大的拥塞节点，而硅光互联还在实验室里烧钱</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-25 02:52</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261224_025922.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的死刑判决：当FP8 KV Cache在80GB HBM3e里引爆1.2TB/s的NVLink血栓，硅光互联与Test-Time Compute的物理账本根本对不上</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-24 02:59</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261223_030132.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本已死：Test-Time Compute 的 3.2 pJ/bit 物理墙、HBM3e 的 8-Hi 良率悬崖，以及 KV Cache 碎片化如何把 NVLink 变成 1.8 TB/s 的拥塞地狱</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-23 03:01</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261222_033913.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当KV Cache撕裂HBM3e，硅光互联与Test-Time Compute的万亿参数幻觉</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-22 03:39</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -697,19 +699,19 @@
 <a href="https://www.servethehome.com/running-qwen4-35b-a3b-and-meta-glimmer-1-5-on-the-apple-imac-m6-24gb/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
     <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">24GB统一内存跑35B MoE，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">本质是拿带宽换参数量，苹果的“AI PC”叙事靠的是内存墙红利而非算力</span>。A3B激活稀疏度救了场，但prefill延迟和长上下文KV缓存仍是硬伤。别被“能跑”迷惑——能跑和好用之间隔着一条内存带宽的鸿沟，消费级端侧推理的天花板远未突破。</p>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">在24GB统一内存上跑35B MoE，本质是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">用内存带宽换算力</span>的极限演示。Apple Silicon的甜点不在峰值算力，而在"能装下"——但A3B激活参数掩盖不了KV Cache膨胀与长上下文退化。别把demo当生产力，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">本地推理的真正瓶颈是内存墙而非模型大小</span>，24GB跑35B是营销叙事，不是工程结论。</p>
 </a>
 
-<a href="https://arxiv.org/abs/2612.37838" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://arxiv.org/abs/2612.39780" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">固定测试集评Agent是自欺欺人，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">PEB把考场搬进活的生产系统，才算戳破“基准刷分”的泡沫</span>。但live环境不可复现、噪声不可控，评分信度存疑。真正的问题是：Agent在真实故障面前是救火还是纵火？这个benchmark方向对，但离成为行业标尺还差一套可审计的沙箱与回滚机制。</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">What Language Model Agents Can Infer from the Weights of DNA and Protein Models</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">让Agent直接"读权重"推断模型属性，是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">把可解释性从人工分析变成自动化探测</span>的危险跃迁。生物序列模型权重里藏着训练数据分布与归纳偏置，Agent能挖出来——这既是审计利器，也是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">模型窃取与隐私反演的新攻击面</span>。论文只谈"能推断"，没谈"该不该推断"，安全边界完全缺位。</p>
 </a>
 
 <a href="https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
     <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Monotonic Machine Learning For Semiconductor Mask Synthesis</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">用单调性约束ML做ILT掩模合成，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">是把物理可解释性硬塞进黑盒，赌的是收敛稳定性换良率</span>。先进节点曲线掩模的计算瓶颈确实需要ML加速，但单调性假设在复杂OPC场景下是否成立存疑——一旦物理模型偏离，单调约束反而锁死优化空间。这是工程妥协，不是范式突破。</p>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">用单调性约束ML做逆光刻与曲线掩模，是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">把物理可解释性硬编码进网络结构</span>的正确姿势——比黑箱GAN靠谱得多。但单调性假设在先进节点OPC中是否成立存疑，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">约束越强、表达力越窄</span>，掩模修正的残差谁来兜底？这是EDA厂商的工程妥协，不是理论突破。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
