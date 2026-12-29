@@ -368,29 +368,31 @@
     
     
     
+    
     <!-- DEEP_DIVES_START -->
     <article class="group relative bg-white border border-slate-200 p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 pr-0 md:pr-8 flex flex-col h-full">
         <div class="flex items-center justify-between mb-6">
             <div class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider">
                 <span class="text-white bg-blue-600 px-3 py-1.5 rounded-md shadow-sm">核心研判 / Tech Thesis</span>
-                <span class="text-slate-500">2026-12-28 02:36</span>
+                <span class="text-slate-500">2026-12-29 04:31</span>
             </div>
         </div>
         <h4 class="text-3xl md:text-[2.2rem] font-black text-slate-900 mb-6 group-hover:text-blue-600 transition-colors duration-300 leading-[1.25] tracking-tight">
-            内存墙下的算力骗局：当Test-Time Compute撞上HBM3e的物理天花板，硅光互联与KV Cache碎片化如何吞噬你的推理毛利
+            算力账本已死：当KV Cache碎片化撞上HBM内存墙，硅光互联也救不了你——Test-Time Compute的经济学破产推演
         </h4>
         <div class="text-lg text-slate-600 font-serif leading-relaxed mb-8 space-y-4 flex-grow">
-            市场正在为"推理时计算"（Test-Time Compute）和"长上下文"叙事支付荒谬的估值溢价。华尔街的模型假设算力供给弹性无限，却无视了物理定律的刚性约束。本文用硬核数据证伪三个核心谎言：第一，在FP8精度下，100K上下文的并发请求将瞬间榨干80GB HBM3e，导致NVLink变成最大的拥塞节点，而非算力单元；第二，KV Cache的碎片化使有效显存带宽利用率跌破40%，硅光互联在1.6Tbps下仍无法解决微秒级延迟的拓扑拥塞；第三，TSV穿孔热密度已达物理极限，HBM4堆叠良率将跌破60%，每GB成本不降反升。结论：推理毛利率将在18个月内被内存墙压缩至负值，当前估值模型需重构。
+            市场正在兜售一个危险的幻觉：Test-Time Compute（测试时计算）是通往AGI的线性捷径，硅光互联将瞬间抹平内存墙。这是用叙事替代物理定律的典型骗局。本报告用硬核数据证明三个反共识真相：第一，在FP8精度下，100K上下文的并发请求将瞬间榨干80GB HBM3e，KV Cache碎片化导致的显存利用率衰减高达37%，NVLink成为最大拥塞节点；第二，硅光互联的1.6Tbps带宽在pJ/bit功耗账本前仍是奢侈品，每bit传输能耗0.5pJ的物理下限决定了光进铜退的拐点在3.2Tbps而非当下；第三，Test-Time Compute的边际收益在推理链长度超过4096 token后呈对数衰减，单位token成本曲线在并发超过128时垂直拉升。这不是工程优化问题，是热力学第二定律的账单。
         </div>
         <div class="mt-2 pt-2">
-            <a href="articles/20261228_023647.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
+            <a href="articles/20261229_043153.html" class="inline-flex items-center gap-2 bg-slate-900 text-white px-8 py-3.5 rounded-xl font-bold tracking-wide hover:bg-blue-600 transition-colors duration-300">
                 阅读完整深度研判 
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
             </a>
         </div>
-        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261227_021050.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">系统升级中</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-27 02:10</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261226_024304.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">系统升级中</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-26 02:43</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261225_025218.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当 100K 上下文撞上 80GB HBM3e，NVLink 就是最大的拥塞节点，而硅光互联还在实验室里烧钱</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-25 02:52</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261224_025922.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的死刑判决：当FP8 KV Cache在80GB HBM3e里引爆1.2TB/s的NVLink血栓，硅光互联与Test-Time Compute的物理账本根本对不上</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-24 02:59</div></a></li></ul></div>
+        <div class="mt-8 pt-8 border-t border-slate-200"><h4 class="text-sm font-black text-slate-400 uppercase tracking-widest mb-5 flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>过往深度研判 ARCHIVE</h4><ul class="space-y-4"><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261228_023647.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">内存墙下的算力骗局：当Test-Time Compute撞上HBM3e的物理天花板，硅光互联与KV Cache碎片化如何吞噬你的推理毛利</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-28 02:36</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261227_021050.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">系统升级中</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-27 02:10</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261226_024304.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">系统升级中</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-26 02:43</div></a></li><li class="border-b border-slate-100 last:border-0 pb-3 last:pb-0"><a href="articles/20261225_025218.html" class="group block"><div class="text-sm md:text-base font-bold text-slate-700 group-hover:text-blue-600 transition-colors leading-snug mb-1">算力账本的血腥真相：当 100K 上下文撞上 80GB HBM3e，NVLink 就是最大的拥塞节点，而硅光互联还在实验室里烧钱</div><div class="text-xs text-slate-400 font-medium uppercase tracking-wider">2026-12-25 02:52</div></a></li></ul></div>
     </article>
     <!-- DEEP_DIVES_END -->
+    
     
     
     
@@ -700,22 +702,22 @@
                 </div>
             <div class="space-y-4">
                     <!-- RADAR_START -->
-<a href="https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
-    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Monotonic Machine Learning For Semiconductor Mask Synthesis</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">用单调性约束ML做逆光刻，本质是<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">给黑盒优化套上物理可解释的缰绳</span>。先进节点掩模合成已到算力悬崖，纯暴力搜索死路一条。但单调性假设是否过度简化了 curvilinear 图形的耦合效应？<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这波ML+EDA的甜点区在“约束嵌入”而非“端到端替代”</span>，谁先跑通OPC闭环谁吃下3nm以下红利。</p>
-</a>
-
-<a href="https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
-    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">ADEPT FV in the AI Era: Who Checks the Proof Statement?</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">AI能写property、模型和证明脚本，但<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">形式验证的信任链断在“谁来审AI的审”</span>。这是Agent落地的死穴：生成容易，担责难。芯片验证容错率为零，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">没有可审计的judgement trace，AI写的proof就是高级垃圾</span>。EDA巨头该抢的是“AI输出可追溯性”标准，而非卷生成速度。</p>
-</a>
-
-<a href="https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+<a href="https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
     <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">AI Infra</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
-    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Dynatron J25 4U AMD SP7 Cooler Quick Look</h4>
-    <p class="text-base text-slate-600 font-serif leading-relaxed">600W散热、4U塔式、SP7 Venice——<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这是AI Infra的物理天花板在报警</span>。单路CPU功耗直奔600W，机柜功率密度失控，<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">风冷已到极限，液冷不是选项是必选项</span>。Dynatron这类散热器是过渡期的止痛药，真正的问题是：当每颗CPU都成电老虎，数据中心PUE账本谁来买单？</p>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">Chiplet GPU的LLM推理优化终于有人系统性地做了，但<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这篇论文暴露了一个尴尬现实：学术界对chiplet的调度优化仍停留在“打补丁”阶段</span>，缺乏对die间互联带宽瓶颈的根因建模。工业界（AMD MI300系列）早已量产，学术界的characterization才刚跟上——这种滞后在AI Infra领域是致命的。真正的问题不是“如何优化”，而是“为什么chiplet架构的编程模型至今没有统一抽象”。</p>
+</a>
+
+<a href="https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">Agent</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">Ant Group's Robotics Arm Raises $840 million</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">蚂蚁旗下Robbyant成立仅一年就融了8.4亿美元、20+投资方——<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">这不是对技术的定价，是对“具身智能+蚂蚁场景”叙事的FOMO溢价</span>。但Agent赛道最核心的瓶颈从来不是钱：是真实物理交互数据的获取成本和sim-to-real gap。蚂蚁有支付场景、有风控数据，但机器人操作数据几乎为零。这笔钱如果烧在数据采集基础设施上还有戏，烧在demo上就是下一个估值倒挂案例。</p>
+</a>
+
+<a href="https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/" target="_blank" class="block bg-slate-100/70 hover:bg-slate-100 p-6 rounded-xl transition-colors group border border-transparent hover:border-slate-200 mb-4">
+    <div class="flex items-center justify-between mb-3"><span class="text-sm font-bold text-blue-600 bg-blue-100 px-2.5 py-0.5 rounded uppercase tracking-wider">芯片前沿</span><span class="text-sm font-semibold text-slate-500">今日前沿</span></div>
+    <h4 class="text-lg font-bold text-slate-900 leading-snug group-hover:text-blue-600 transition-colors mb-3">SK hynix Starts Mass Production of 8-High HBM4E</h4>
+    <p class="text-base text-slate-600 font-serif leading-relaxed">SK海力士HBM4E 8-high 32GB量产，看似常规迭代，实则<span class="underline decoration-wavy decoration-blue-500 underline-offset-4 font-semibold text-slate-800">卡位的是NVIDIA Rubin之后那一代GPU的memory wall解法</span>。但注意：8-high而非12-high，说明TSV良率和散热仍是硬约束。更关键的是，HBM4E的base die逻辑层是否引入定制化计算单元，将决定内存从“被动存储”变成“近存计算节点”——这才是三星和SK海力士真正的分水岭，而非容量数字。</p>
 </a><div class="mt-6 pt-5 border-t border-slate-200"><a href="radar_archive.html" class="inline-flex items-center gap-2 text-sm font-bold text-slate-500 hover:text-emerald-600 transition-colors uppercase tracking-widest">过往情报雷达 Archive <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a></div>
 <!-- RADAR_END -->
                 </div>    
